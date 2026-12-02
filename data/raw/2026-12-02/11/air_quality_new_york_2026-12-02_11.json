@@ -1,0 +1,30 @@
+{
+  "ville": "New York",
+  "pays": "US",
+  "lat": 40.7128,
+  "lon": -74.006,
+  "date_extraction": "2026-12-02",
+  "heure_extraction": "11",
+  "timestamp_utc": "2026-12-02T11:23:55",
+  "source": "openweather_air_pollution",
+  "raw_response": {
+    "list": [
+      {
+        "main": {
+          "aqi": 2
+        },
+        "components": {
+          "co": 536.87,
+          "no": 5.15,
+          "no2": 59.82,
+          "o3": 2.03,
+          "so2": 2.33,
+          "pm2_5": 21.12,
+          "pm10": 30.59,
+          "nh3": 0.43
+        },
+        "dt": 1796210501
+      }
+    ]
+  }
+}
