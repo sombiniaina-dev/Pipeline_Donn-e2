@@ -1,0 +1,30 @@
+{
+  "ville": "Paris",
+  "pays": "FR",
+  "lat": 48.8566,
+  "lon": 2.3522,
+  "date_extraction": "2026-12-13",
+  "heure_extraction": "08",
+  "timestamp_utc": "2026-12-13T08:15:37",
+  "source": "openweather_air_pollution",
+  "raw_response": {
+    "list": [
+      {
+        "main": {
+          "aqi": 2
+        },
+        "components": {
+          "co": 133.9,
+          "no": 0,
+          "no2": 3.02,
+          "o3": 65.48,
+          "so2": 0.32,
+          "pm2_5": 1.92,
+          "pm10": 2.56,
+          "nh3": 0.27
+        },
+        "dt": 1797149738
+      }
+    ]
+  }
+}
