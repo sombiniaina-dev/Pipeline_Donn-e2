@@ -1,0 +1,30 @@
+{
+  "ville": "Tokyo",
+  "pays": "JP",
+  "lat": 35.6762,
+  "lon": 139.6503,
+  "date_extraction": "2026-12-24",
+  "heure_extraction": "11",
+  "timestamp_utc": "2026-12-24T11:00:20",
+  "source": "openweather_air_pollution",
+  "raw_response": {
+    "list": [
+      {
+        "main": {
+          "aqi": 2
+        },
+        "components": {
+          "co": 186.22,
+          "no": 0,
+          "no2": 20.36,
+          "o3": 75.73,
+          "so2": 16.07,
+          "pm2_5": 5.99,
+          "pm10": 8.7,
+          "nh3": 0.3
+        },
+        "dt": 1798110014
+      }
+    ]
+  }
+}
